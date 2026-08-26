@@ -1,4 +1,4 @@
-import { createClient } from '@supabase/supabase-client'
+import { createClient } from '@supabase/supabase-js'
 
 // 1. Pull the keys securely from your new .env file
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
